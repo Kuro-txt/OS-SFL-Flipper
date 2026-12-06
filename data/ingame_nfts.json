@@ -32,8 +32,8 @@
     },
     {
       "id": 3048,
-      "floor": 0.094,
-      "lastSalePrice": 0.09,
+      "floor": 0.099,
+      "lastSalePrice": 0.097,
       "supply": 19748,
       "collection": "collectibles"
     },
@@ -82,31 +82,11 @@
       "boost_text": ""
     },
     {
-      "id": 1211,
-      "floor": 0.12,
-      "lastSalePrice": 0.07,
-      "supply": 10527,
-      "collection": "collectibles",
-      "name": "Classy Bear",
-      "have_boost": 0,
-      "boost_text": ""
-    },
-    {
       "id": 3045,
-      "floor": 0.13,
+      "floor": 0.1299,
       "lastSalePrice": 0.001,
       "supply": 18447,
       "collection": "collectibles"
-    },
-    {
-      "id": 1212,
-      "floor": 0.13,
-      "lastSalePrice": 0.0011,
-      "supply": 63768,
-      "collection": "collectibles",
-      "name": "Farmer Bear",
-      "have_boost": 0,
-      "boost_text": ""
     },
     {
       "id": 3019,
@@ -145,6 +125,16 @@
       "supply": 12078,
       "collection": "collectibles",
       "name": "Pet Kennel",
+      "have_boost": 0,
+      "boost_text": ""
+    },
+    {
+      "id": 1212,
+      "floor": 0.14,
+      "lastSalePrice": 0.13,
+      "supply": 63768,
+      "collection": "collectibles",
+      "name": "Farmer Bear",
       "have_boost": 0,
       "boost_text": ""
     },
@@ -230,9 +220,19 @@
       "boost_text": ""
     },
     {
-      "id": 2296,
+      "id": 1211,
       "floor": 0.168,
-      "lastSalePrice": 0.1679,
+      "lastSalePrice": 0.12,
+      "supply": 10527,
+      "collection": "collectibles",
+      "name": "Classy Bear",
+      "have_boost": 0,
+      "boost_text": ""
+    },
+    {
+      "id": 2296,
+      "floor": 0.1689,
+      "lastSalePrice": 0.168,
       "supply": 8542,
       "collection": "collectibles",
       "name": "Garbage Bin",
@@ -241,7 +241,7 @@
     },
     {
       "id": 2830,
-      "floor": 0.17,
+      "floor": 0.1699,
       "lastSalePrice": 0.0152,
       "supply": 10445,
       "collection": "collectibles",
@@ -298,7 +298,7 @@
     },
     {
       "id": 2169,
-      "floor": 0.2099,
+      "floor": 0.21,
       "lastSalePrice": 0.2099,
       "supply": 9497,
       "collection": "collectibles",
@@ -312,16 +312,6 @@
       "lastSalePrice": 0.091,
       "supply": 4149,
       "collection": "collectibles"
-    },
-    {
-      "id": 2295,
-      "floor": 0.23,
-      "lastSalePrice": 0.189,
-      "supply": 10860,
-      "collection": "collectibles",
-      "name": "Long Rug",
-      "have_boost": 0,
-      "boost_text": ""
     },
     {
       "id": 2267,
@@ -340,6 +330,16 @@
       "supply": 19625,
       "collection": "collectibles",
       "name": "Mama Duck",
+      "have_boost": 0,
+      "boost_text": ""
+    },
+    {
+      "id": 2295,
+      "floor": 0.24,
+      "lastSalePrice": 0.23,
+      "supply": 10860,
+      "collection": "collectibles",
+      "name": "Long Rug",
       "have_boost": 0,
       "boost_text": ""
     },
@@ -523,7 +523,7 @@
     },
     {
       "id": 2297,
-      "floor": 0.48,
+      "floor": 0.4799,
       "lastSalePrice": 0.4799,
       "supply": 3434,
       "collection": "collectibles",
@@ -546,13 +546,6 @@
       "floor": 0.5,
       "lastSalePrice": 0.21,
       "supply": 2154,
-      "collection": "collectibles"
-    },
-    {
-      "id": 2388,
-      "floor": 0.5,
-      "lastSalePrice": 0.65,
-      "supply": 2664,
       "collection": "collectibles"
     },
     {
@@ -604,7 +597,7 @@
     },
     {
       "id": 1233,
-      "floor": 0.5899,
+      "floor": 0.59,
       "lastSalePrice": 0.5899,
       "supply": 14925,
       "collection": "collectibles",
@@ -631,6 +624,13 @@
       "name": "Lifeguard Ring",
       "have_boost": 0,
       "boost_text": ""
+    },
+    {
+      "id": 2388,
+      "floor": 0.7,
+      "lastSalePrice": 0.65,
+      "supply": 2664,
+      "collection": "collectibles"
     },
     {
       "id": 1273,
@@ -691,23 +691,13 @@
     },
     {
       "id": 2148,
-      "floor": 0.89,
-      "lastSalePrice": 0.14,
+      "floor": 0.8899,
+      "lastSalePrice": 0.1421,
       "supply": 2095,
       "collection": "collectibles",
       "name": "Cow Scratcher",
       "have_boost": 0,
       "boost_text": ""
-    },
-    {
-      "id": 2539,
-      "floor": 0.8979,
-      "lastSalePrice": 0.8978,
-      "supply": 26497,
-      "collection": "collectibles",
-      "name": "Anemone Flower",
-      "have_boost": 1,
-      "boost_text": "+1 Fishing minigame attempt"
     },
     {
       "id": 1277,
@@ -730,6 +720,16 @@
       "boost_text": ""
     },
     {
+      "id": 2539,
+      "floor": 0.9,
+      "lastSalePrice": 0.9,
+      "supply": 26497,
+      "collection": "collectibles",
+      "name": "Anemone Flower",
+      "have_boost": 1,
+      "boost_text": "+1 Fishing minigame attempt"
+    },
+    {
       "id": 426,
       "floor": 0.94,
       "lastSalePrice": 0.944,
@@ -741,7 +741,7 @@
     },
     {
       "id": 2708,
-      "floor": 0.95,
+      "floor": 0.9499,
       "lastSalePrice": 0.011,
       "supply": 7977,
       "collection": "collectibles",
@@ -761,7 +761,7 @@
     },
     {
       "id": 2170,
-      "floor": 0.99,
+      "floor": 0.9899,
       "lastSalePrice": 0.2321,
       "supply": 1746,
       "collection": "collectibles",
@@ -828,8 +828,8 @@
     },
     {
       "id": 2149,
-      "floor": 1.12,
-      "lastSalePrice": 1.1199,
+      "floor": 1.149,
+      "lastSalePrice": 1.12,
       "supply": 2608,
       "collection": "collectibles",
       "name": "Spinning Wheel",
@@ -1031,21 +1031,21 @@
       "boost_text": ""
     },
     {
-      "id": 2361,
-      "floor": 1.7,
-      "lastSalePrice": 0.999,
-      "supply": 538,
-      "collection": "collectibles"
-    },
-    {
       "id": 2997,
-      "floor": 1.788,
+      "floor": 1.699,
       "lastSalePrice": 1.788,
       "supply": 28490,
       "collection": "collectibles",
       "name": "Salt Crystal Flower",
       "have_boost": 1,
       "boost_text": "5% chance for +1 Flower"
+    },
+    {
+      "id": 2361,
+      "floor": 1.7,
+      "lastSalePrice": 0.999,
+      "supply": 538,
+      "collection": "collectibles"
     },
     {
       "id": 2359,
@@ -1065,6 +1065,16 @@
       "boost_text": ""
     },
     {
+      "id": 2236,
+      "floor": 1.8999,
+      "lastSalePrice": 1.9,
+      "supply": 623,
+      "collection": "collectibles",
+      "name": "Orange Bunny Lantern",
+      "have_boost": 0,
+      "boost_text": ""
+    },
+    {
       "id": 2015,
       "floor": 1.9,
       "lastSalePrice": 0.5334,
@@ -1080,16 +1090,6 @@
       "lastSalePrice": 0.8,
       "supply": 596,
       "collection": "collectibles"
-    },
-    {
-      "id": 2236,
-      "floor": 1.94,
-      "lastSalePrice": 1.9,
-      "supply": 623,
-      "collection": "collectibles",
-      "name": "Orange Bunny Lantern",
-      "have_boost": 0,
-      "boost_text": ""
     },
     {
       "id": 2102,
@@ -1549,7 +1549,7 @@
     {
       "id": 2240,
       "floor": 3.98,
-      "lastSalePrice": 3.8995,
+      "lastSalePrice": 0.7101,
       "supply": 330,
       "collection": "collectibles",
       "name": "Easter Basket",
@@ -1759,16 +1759,6 @@
       "boost_text": ""
     },
     {
-      "id": 1286,
-      "floor": 4.7878,
-      "lastSalePrice": 4,
-      "supply": 2115,
-      "collection": "collectibles",
-      "name": "Crow Rock",
-      "have_boost": 0,
-      "boost_text": ""
-    },
-    {
       "id": 2032,
       "floor": 4.7999,
       "lastSalePrice": 3.5,
@@ -1815,6 +1805,16 @@
       "supply": 331,
       "collection": "collectibles",
       "name": "Guillotine",
+      "have_boost": 0,
+      "boost_text": ""
+    },
+    {
+      "id": 1286,
+      "floor": 4.99,
+      "lastSalePrice": 4.7878,
+      "supply": 2115,
+      "collection": "collectibles",
+      "name": "Crow Rock",
       "have_boost": 0,
       "boost_text": ""
     },
@@ -2124,8 +2124,8 @@
     },
     {
       "id": 2335,
-      "floor": 6.329,
-      "lastSalePrice": 6.3,
+      "floor": 6.4,
+      "lastSalePrice": 6.329,
       "supply": 13190,
       "collection": "collectibles",
       "name": "Pet Bowls",
@@ -2377,14 +2377,14 @@
       "boost_text": ""
     },
     {
-      "id": 1262,
-      "floor": 13.9,
-      "lastSalePrice": 13.89,
-      "supply": 1384,
+      "id": 455,
+      "floor": 13,
+      "lastSalePrice": 13,
+      "supply": 4280,
       "collection": "collectibles",
-      "name": "Cobalt",
-      "have_boost": 0,
-      "boost_text": ""
+      "name": "Karkinos",
+      "have_boost": 1,
+      "boost_text": "+0.1 Cabbage\nDisabled if Cabbage Boy Active"
     },
     {
       "id": 2274,
@@ -2434,16 +2434,6 @@
       "collection": "collectibles"
     },
     {
-      "id": 455,
-      "floor": 14,
-      "lastSalePrice": 13,
-      "supply": 4280,
-      "collection": "collectibles",
-      "name": "Karkinos",
-      "have_boost": 1,
-      "boost_text": "+0.1 Cabbage\nDisabled if Cabbage Boy Active"
-    },
-    {
       "id": 2280,
       "floor": 14.289,
       "lastSalePrice": 8,
@@ -2482,20 +2472,10 @@
     },
     {
       "id": 2374,
-      "floor": 14.9,
+      "floor": 14.89,
       "lastSalePrice": 12.5,
       "supply": 50,
       "collection": "collectibles"
-    },
-    {
-      "id": 1261,
-      "floor": 14.99,
-      "lastSalePrice": 14.96,
-      "supply": 1299,
-      "collection": "collectibles",
-      "name": "Clementine",
-      "have_boost": 0,
-      "boost_text": ""
     },
     {
       "id": 2277,
@@ -2579,8 +2559,8 @@
     },
     {
       "id": 432,
-      "floor": 17.8685,
-      "lastSalePrice": 17.5,
+      "floor": 17,
+      "lastSalePrice": 15.1511,
       "supply": 9030,
       "collection": "collectibles",
       "name": "Victoria Sisters",
@@ -2619,8 +2599,8 @@
     },
     {
       "id": 2996,
-      "floor": 19.95,
-      "lastSalePrice": 19.5,
+      "floor": 19.8,
+      "lastSalePrice": 19.95,
       "supply": 3660,
       "collection": "collectibles",
       "name": "Flamingo Chicken",
@@ -2640,7 +2620,7 @@
     {
       "id": 457,
       "floor": 20,
-      "lastSalePrice": 18,
+      "lastSalePrice": 20,
       "supply": 6752,
       "collection": "collectibles",
       "name": "Purple Trail",
@@ -2656,6 +2636,16 @@
       "name": "Sunlit Citadel",
       "have_boost": 0,
       "boost_text": ""
+    },
+    {
+      "id": 909,
+      "floor": 21,
+      "lastSalePrice": 19,
+      "supply": 45998,
+      "collection": "collectibles",
+      "name": "Easter Bunny",
+      "have_boost": 1,
+      "boost_text": "+20% Carrot"
     },
     {
       "id": 2326,
@@ -2705,16 +2695,6 @@
       "collection": "collectibles"
     },
     {
-      "id": 909,
-      "floor": 24,
-      "lastSalePrice": 22,
-      "supply": 45998,
-      "collection": "collectibles",
-      "name": "Easter Bunny",
-      "have_boost": 1,
-      "boost_text": "+20% Carrot"
-    },
-    {
       "id": 2039,
       "floor": 24.2799,
       "lastSalePrice": 10,
@@ -2726,13 +2706,20 @@
     },
     {
       "id": 610,
-      "floor": 24.92,
-      "lastSalePrice": 24.91,
+      "floor": 24.5,
+      "lastSalePrice": 20.701,
       "supply": 16956,
       "collection": "collectibles",
       "name": "Speed Chicken",
       "have_boost": 1,
       "boost_text": "-10% Chicken Sleep Time"
+    },
+    {
+      "id": 3050,
+      "floor": 24.5,
+      "lastSalePrice": 21,
+      "supply": 5171,
+      "collection": "collectibles"
     },
     {
       "id": 411,
@@ -2745,16 +2732,9 @@
       "boost_text": ""
     },
     {
-      "id": 3050,
-      "floor": 25.499,
-      "lastSalePrice": 24.49,
-      "supply": 5171,
-      "collection": "collectibles"
-    },
-    {
       "id": 3034,
-      "floor": 26.999,
-      "lastSalePrice": 26.9897,
+      "floor": 27,
+      "lastSalePrice": 24.22,
       "supply": 900,
       "collection": "collectibles"
     },
@@ -2776,9 +2756,16 @@
       "collection": "collectibles"
     },
     {
+      "id": 3035,
+      "floor": 28.8,
+      "lastSalePrice": 27,
+      "supply": 569,
+      "collection": "collectibles"
+    },
+    {
       "id": 926,
       "floor": 29,
-      "lastSalePrice": 29,
+      "lastSalePrice": 28,
       "supply": 4455,
       "collection": "collectibles",
       "name": "Pablo The Bunny",
@@ -2786,25 +2773,8 @@
       "boost_text": "+0.1 Carrot"
     },
     {
-      "id": 3035,
-      "floor": 29,
-      "lastSalePrice": 30.689,
-      "supply": 569,
-      "collection": "collectibles"
-    },
-    {
-      "id": 2713,
-      "floor": 29.9,
-      "lastSalePrice": 26,
-      "supply": 1847,
-      "collection": "collectibles",
-      "name": "Giant Gold Bone",
-      "have_boost": 1,
-      "boost_text": "+2 Daily Cheers"
-    },
-    {
       "id": 2999,
-      "floor": 29.95,
+      "floor": 29.8,
       "lastSalePrice": 29.949,
       "supply": 551,
       "collection": "collectibles",
@@ -2813,12 +2783,32 @@
       "boost_text": "+5 Sheep XP from Animal Affection tools"
     },
     {
+      "id": 2713,
+      "floor": 29.9,
+      "lastSalePrice": 29,
+      "supply": 1847,
+      "collection": "collectibles",
+      "name": "Giant Gold Bone",
+      "have_boost": 1,
+      "boost_text": "+2 Daily Cheers"
+    },
+    {
       "id": 2348,
       "floor": 30,
       "lastSalePrice": 1.1002,
       "supply": 93,
       "collection": "collectibles",
       "name": "Teeth Toy",
+      "have_boost": 0,
+      "boost_text": ""
+    },
+    {
+      "id": 1261,
+      "floor": 30,
+      "lastSalePrice": 14.99,
+      "supply": 1299,
+      "collection": "collectibles",
+      "name": "Clementine",
       "have_boost": 0,
       "boost_text": ""
     },
@@ -2870,19 +2860,9 @@
       "boost_text": "Fermented Carrots 2x Bumpkin XP"
     },
     {
-      "id": 2530,
-      "floor": 35.5,
-      "lastSalePrice": 35,
-      "supply": 2962,
-      "collection": "collectibles",
-      "name": "Sleepy Chicken",
-      "have_boost": 1,
-      "boost_text": "Chickens cannot get sick during autumn"
-    },
-    {
       "id": 2116,
-      "floor": 35.9989,
-      "lastSalePrice": 27.1,
+      "floor": 35.998,
+      "lastSalePrice": 35.9989,
       "supply": 1309,
       "collection": "collectibles",
       "name": "Pharaoh Chicken",
@@ -2890,34 +2870,24 @@
       "boost_text": "+1 daily Desert Dig attempt"
     },
     {
-      "id": 458,
-      "floor": 36,
-      "lastSalePrice": 33,
-      "supply": 2600,
-      "collection": "collectibles",
-      "name": "Obie",
-      "have_boost": 1,
-      "boost_text": "-25% Eggplant Growth Time"
-    },
-    {
-      "id": 438,
-      "floor": 36,
-      "lastSalePrice": 36.797,
-      "supply": 530,
-      "collection": "collectibles",
-      "name": "Potent Potato",
-      "have_boost": 1,
-      "boost_text": "3% Chance of +10 Potato"
-    },
-    {
       "id": 2159,
-      "floor": 36.9799,
-      "lastSalePrice": 34.5,
+      "floor": 35.9999,
+      "lastSalePrice": 31.2037,
       "supply": 7689,
       "collection": "collectibles",
       "name": "Chicory",
       "have_boost": 1,
       "boost_text": "10% Chance for +1 Flower"
+    },
+    {
+      "id": 438,
+      "floor": 36,
+      "lastSalePrice": 35,
+      "supply": 530,
+      "collection": "collectibles",
+      "name": "Potent Potato",
+      "have_boost": 1,
+      "boost_text": "3% Chance of +10 Potato"
     },
     {
       "id": 487,
@@ -2938,6 +2908,26 @@
       "name": "Blossom Tree",
       "have_boost": 0,
       "boost_text": ""
+    },
+    {
+      "id": 2530,
+      "floor": 37,
+      "lastSalePrice": 35.5,
+      "supply": 2962,
+      "collection": "collectibles",
+      "name": "Sleepy Chicken",
+      "have_boost": 1,
+      "boost_text": "Chickens cannot get sick during autumn"
+    },
+    {
+      "id": 458,
+      "floor": 37,
+      "lastSalePrice": 36,
+      "supply": 2600,
+      "collection": "collectibles",
+      "name": "Obie",
+      "have_boost": 1,
+      "boost_text": "-25% Eggplant Growth Time"
     },
     {
       "id": 2528,
@@ -2961,23 +2951,13 @@
     },
     {
       "id": 3018,
-      "floor": 38.5,
+      "floor": 38.4999,
       "lastSalePrice": 38.5,
       "supply": 5428,
       "collection": "collectibles",
       "name": "Dino Egg Trophy",
       "have_boost": 1,
       "boost_text": "Speed up with Coins instead of Gems (50 Coins/Gem, up to 20,000 Coins/day)."
-    },
-    {
-      "id": 612,
-      "floor": 38.8,
-      "lastSalePrice": 37,
-      "supply": 16864,
-      "collection": "collectibles",
-      "name": "Rich Chicken",
-      "have_boost": 1,
-      "boost_text": "+0.1 Egg"
     },
     {
       "id": 2392,
@@ -2987,24 +2967,34 @@
       "collection": "collectibles"
     },
     {
-      "id": 611,
-      "floor": 38.9,
-      "lastSalePrice": 38.9999,
-      "supply": 17958,
+      "id": 612,
+      "floor": 38.8987,
+      "lastSalePrice": 38.8986,
+      "supply": 16864,
       "collection": "collectibles",
-      "name": "Fat Chicken",
+      "name": "Rich Chicken",
       "have_boost": 1,
-      "boost_text": "-10% Feed to Chicken"
+      "boost_text": "+0.1 Egg"
     },
     {
       "id": 2299,
-      "floor": 38.9949,
-      "lastSalePrice": 38.994,
+      "floor": 39,
+      "lastSalePrice": 38.9949,
       "supply": 2480,
       "collection": "collectibles",
       "name": "Reelmaster's Chair",
       "have_boost": 1,
       "boost_text": "+5 daily fishing reels"
+    },
+    {
+      "id": 611,
+      "floor": 39,
+      "lastSalePrice": 39,
+      "supply": 17958,
+      "collection": "collectibles",
+      "name": "Fat Chicken",
+      "have_boost": 1,
+      "boost_text": "-10% Feed to Chicken"
     },
     {
       "id": 488,
@@ -3038,8 +3028,8 @@
     },
     {
       "id": 2100,
-      "floor": 40.4988,
-      "lastSalePrice": 37.5,
+      "floor": 40,
+      "lastSalePrice": 38,
       "supply": 7109,
       "collection": "collectibles",
       "name": "Desert Rose",
@@ -3049,12 +3039,22 @@
     {
       "id": 439,
       "floor": 42,
-      "lastSalePrice": 39,
+      "lastSalePrice": 41,
       "supply": 481,
       "collection": "collectibles",
       "name": "Radical Radish",
       "have_boost": 1,
       "boost_text": "3% Chance of +10 Radish"
+    },
+    {
+      "id": 1262,
+      "floor": 43,
+      "lastSalePrice": 13.9,
+      "supply": 1384,
+      "collection": "collectibles",
+      "name": "Cobalt",
+      "have_boost": 0,
+      "boost_text": ""
     },
     {
       "id": 2342,
@@ -3068,7 +3068,7 @@
     },
     {
       "id": 437,
-      "floor": 45.9549,
+      "floor": 45,
       "lastSalePrice": 45.954,
       "supply": 497,
       "collection": "collectibles",
@@ -3078,7 +3078,7 @@
     },
     {
       "id": 456,
-      "floor": 47,
+      "floor": 46,
       "lastSalePrice": 47,
       "supply": 2048,
       "collection": "collectibles",
@@ -3105,7 +3105,7 @@
     },
     {
       "id": 2825,
-      "floor": 49,
+      "floor": 48.9,
       "lastSalePrice": 49,
       "supply": 1949,
       "collection": "collectibles",
@@ -3125,8 +3125,8 @@
     },
     {
       "id": 500,
-      "floor": 51.999,
-      "lastSalePrice": 46.033,
+      "floor": 52,
+      "lastSalePrice": 51.999,
       "supply": 1487,
       "collection": "collectibles",
       "name": "Knight Chicken",
@@ -3145,7 +3145,7 @@
     },
     {
       "id": 2538,
-      "floor": 54.4,
+      "floor": 54,
       "lastSalePrice": 52,
       "supply": 3406,
       "collection": "collectibles",
@@ -3154,34 +3154,24 @@
       "boost_text": "+0.1 Egg"
     },
     {
-      "id": 471,
-      "floor": 58,
-      "lastSalePrice": 61.999,
-      "supply": 2300,
-      "collection": "collectibles",
-      "name": "Poppy",
-      "have_boost": 1,
-      "boost_text": "+0.1 Corn"
-    },
-    {
-      "id": 442,
-      "floor": 59,
-      "lastSalePrice": 56,
-      "supply": 2535,
-      "collection": "collectibles",
-      "name": "Lady Bug",
-      "have_boost": 1,
-      "boost_text": "+0.25 Apple"
-    },
-    {
       "id": 2532,
-      "floor": 61,
+      "floor": 60.9999,
       "lastSalePrice": 36.0001,
       "supply": 501,
       "collection": "collectibles",
       "name": "Astronaut Sheep",
       "have_boost": 1,
       "boost_text": "+0.1 Wool"
+    },
+    {
+      "id": 442,
+      "floor": 61,
+      "lastSalePrice": 59,
+      "supply": 2535,
+      "collection": "collectibles",
+      "name": "Lady Bug",
+      "have_boost": 1,
+      "boost_text": "+0.25 Apple"
     },
     {
       "id": 2257,
@@ -3214,14 +3204,14 @@
       "boost_text": "+0.25 Rice"
     },
     {
-      "id": 446,
-      "floor": 63,
-      "lastSalePrice": 62,
-      "supply": 6840,
+      "id": 471,
+      "floor": 62,
+      "lastSalePrice": 58,
+      "supply": 2300,
       "collection": "collectibles",
-      "name": "Maneki Neko",
+      "name": "Poppy",
       "have_boost": 1,
-      "boost_text": "1 Free Food per Day"
+      "boost_text": "+0.1 Corn"
     },
     {
       "id": 834,
@@ -3232,7 +3222,7 @@
     },
     {
       "id": 434,
-      "floor": 64,
+      "floor": 67,
       "lastSalePrice": 53,
       "supply": 1050,
       "collection": "collectibles",
@@ -3241,21 +3231,31 @@
       "boost_text": "+0.25 Cabbage"
     },
     {
+      "id": 446,
+      "floor": 67,
+      "lastSalePrice": 56,
+      "supply": 6840,
+      "collection": "collectibles",
+      "name": "Maneki Neko",
+      "have_boost": 1,
+      "boost_text": "1 Free Food per Day"
+    },
+    {
+      "id": 3036,
+      "floor": 69,
+      "lastSalePrice": 56.1001,
+      "supply": 619,
+      "collection": "collectibles"
+    },
+    {
       "id": 2826,
-      "floor": 65,
-      "lastSalePrice": 64,
+      "floor": 69,
+      "lastSalePrice": 68,
       "supply": 4133,
       "collection": "collectibles",
       "name": "Meerkat",
       "have_boost": 1,
       "boost_text": "+5 daily Desert Digs attempts\n+1 Sand"
-    },
-    {
-      "id": 3036,
-      "floor": 69.999,
-      "lastSalePrice": 56.1001,
-      "supply": 619,
-      "collection": "collectibles"
     },
     {
       "id": 2016,
@@ -3269,7 +3269,7 @@
     },
     {
       "id": 433,
-      "floor": 75,
+      "floor": 74,
       "lastSalePrice": 72,
       "supply": 1000,
       "collection": "collectibles",
@@ -3289,8 +3289,8 @@
     },
     {
       "id": 2270,
-      "floor": 81,
-      "lastSalePrice": 81,
+      "floor": 80,
+      "lastSalePrice": 58,
       "supply": 587,
       "collection": "collectibles",
       "name": "Giant Zucchini",
@@ -3299,7 +3299,7 @@
     },
     {
       "id": 486,
-      "floor": 82.999,
+      "floor": 82,
       "lastSalePrice": 68.001,
       "supply": 1583,
       "collection": "collectibles",
@@ -3316,8 +3316,8 @@
     },
     {
       "id": 2268,
-      "floor": 84.8999,
-      "lastSalePrice": 70.9999,
+      "floor": 84,
+      "lastSalePrice": 68.0002,
       "supply": 1431,
       "collection": "collectibles",
       "name": "Giant Yam",
@@ -3333,7 +3333,7 @@
     },
     {
       "id": 2254,
-      "floor": 89.999,
+      "floor": 89,
       "lastSalePrice": 77.603,
       "supply": 1582,
       "collection": "collectibles",
@@ -3343,23 +3343,13 @@
     },
     {
       "id": 2203,
-      "floor": 90,
+      "floor": 89,
       "lastSalePrice": 80.002,
       "supply": 1549,
       "collection": "collectibles",
       "name": "Jellyfish",
       "have_boost": 1,
       "boost_text": "+1 Fish during Summer"
-    },
-    {
-      "id": 2109,
-      "floor": 91,
-      "lastSalePrice": 90,
-      "supply": 1852,
-      "collection": "collectibles",
-      "name": "Reveling Lemon",
-      "have_boost": 1,
-      "boost_text": "+0.25 Lemon"
     },
     {
       "id": 492,
@@ -3370,6 +3360,16 @@
       "name": "Flower Fox",
       "have_boost": 1,
       "boost_text": "-10% Flower Growth Time"
+    },
+    {
+      "id": 2109,
+      "floor": 94.8999,
+      "lastSalePrice": 91,
+      "supply": 1852,
+      "collection": "collectibles",
+      "name": "Reveling Lemon",
+      "have_boost": 1,
+      "boost_text": "+0.25 Lemon"
     },
     {
       "id": 2201,
@@ -3400,8 +3400,8 @@
     },
     {
       "id": 473,
-      "floor": 99,
-      "lastSalePrice": 92.1,
+      "floor": 101.98,
+      "lastSalePrice": 99,
       "supply": 2770,
       "collection": "collectibles",
       "name": "Kernaldo",
@@ -3420,7 +3420,7 @@
     },
     {
       "id": 443,
-      "floor": 107,
+      "floor": 106,
       "lastSalePrice": 107,
       "supply": 1035,
       "collection": "collectibles",
@@ -3437,8 +3437,8 @@
     },
     {
       "id": 1114,
-      "floor": 116,
-      "lastSalePrice": 115,
+      "floor": 115,
+      "lastSalePrice": 99,
       "supply": 3084,
       "collection": "collectibles",
       "name": "Undead Rooster",
@@ -3466,6 +3466,23 @@
       "boost_text": "+0.05 Oil"
     },
     {
+      "id": 3033,
+      "floor": 134,
+      "lastSalePrice": 149,
+      "supply": 823,
+      "collection": "collectibles"
+    },
+    {
+      "id": 472,
+      "floor": 135,
+      "lastSalePrice": 121.113,
+      "supply": 2776,
+      "collection": "collectibles",
+      "name": "Grain Grinder",
+      "have_boost": 1,
+      "boost_text": "+20% Bumpkin XP from Cakes"
+    },
+    {
       "id": 2200,
       "floor": 135,
       "lastSalePrice": 128.199,
@@ -3476,21 +3493,24 @@
       "boost_text": "Sheep cannot get sick during winter"
     },
     {
-      "id": 3033,
-      "floor": 135,
-      "lastSalePrice": 149,
-      "supply": 823,
-      "collection": "collectibles"
+      "id": 447,
+      "floor": 136.01,
+      "lastSalePrice": 137,
+      "supply": 7856,
+      "collection": "collectibles",
+      "name": "Tiki Totem",
+      "have_boost": 1,
+      "boost_text": "+0.1 Wood"
     },
     {
-      "id": 472,
-      "floor": 136,
-      "lastSalePrice": 121.113,
-      "supply": 2776,
+      "id": 2191,
+      "floor": 137.999,
+      "lastSalePrice": 121,
+      "supply": 855,
       "collection": "collectibles",
-      "name": "Grain Grinder",
+      "name": "Mammoth",
       "have_boost": 1,
-      "boost_text": "+20% Bumpkin XP from Cakes"
+      "boost_text": "-25% Cow Sleep Time"
     },
     {
       "id": 474,
@@ -3513,14 +3533,14 @@
       "boost_text": "4x Chance of Mutant Crop"
     },
     {
-      "id": 2191,
-      "floor": 141.999,
-      "lastSalePrice": 121,
-      "supply": 855,
+      "id": 479,
+      "floor": 142,
+      "lastSalePrice": 81,
+      "supply": 800,
       "collection": "collectibles",
-      "name": "Mammoth",
+      "name": "Alba",
       "have_boost": 1,
-      "boost_text": "-25% Cow Sleep Time"
+      "boost_text": "50% Chance of +1 Basic Fish"
     },
     {
       "id": 1539,
@@ -3531,16 +3551,6 @@
       "name": "Lemon Shark",
       "have_boost": 1,
       "boost_text": "+0.2 Lemons"
-    },
-    {
-      "id": 479,
-      "floor": 144,
-      "lastSalePrice": 81,
-      "supply": 800,
-      "collection": "collectibles",
-      "name": "Alba",
-      "have_boost": 1,
-      "boost_text": "50% Chance of +1 Basic Fish"
     },
     {
       "id": 2525,
@@ -3554,7 +3564,7 @@
     },
     {
       "id": 2199,
-      "floor": 144.88,
+      "floor": 144.879,
       "lastSalePrice": 120,
       "supply": 227,
       "collection": "collectibles",
@@ -3583,6 +3593,16 @@
       "boost_text": "+0.5 Pumpkin"
     },
     {
+      "id": 911,
+      "floor": 149,
+      "lastSalePrice": 140,
+      "supply": 5563,
+      "collection": "collectibles",
+      "name": "Observatory",
+      "have_boost": 1,
+      "boost_text": "+5% Bumpkin XP"
+    },
+    {
       "id": 2390,
       "floor": 150,
       "lastSalePrice": 45,
@@ -3600,34 +3620,14 @@
       "boost_text": "+500 Bumpkin XP from Cheese Recipes"
     },
     {
-      "id": 911,
-      "floor": 150,
-      "lastSalePrice": 150,
-      "supply": 5563,
-      "collection": "collectibles",
-      "name": "Observatory",
-      "have_boost": 1,
-      "boost_text": "+5% Bumpkin XP"
-    },
-    {
       "id": 420,
-      "floor": 155,
-      "lastSalePrice": 150,
+      "floor": 153,
+      "lastSalePrice": 152,
       "supply": 17857,
       "collection": "collectibles",
       "name": "Nancy",
       "have_boost": 1,
       "boost_text": "-15% Crop Growth Time\nDisabled if Scarecrow or Kuebiko Active"
-    },
-    {
-      "id": 447,
-      "floor": 155.5,
-      "lastSalePrice": 150,
-      "supply": 7856,
-      "collection": "collectibles",
-      "name": "Tiki Totem",
-      "have_boost": 1,
-      "boost_text": "+0.1 Wood"
     },
     {
       "id": 496,
@@ -3661,7 +3661,7 @@
     },
     {
       "id": 2105,
-      "floor": 178,
+      "floor": 177,
       "lastSalePrice": 177,
       "supply": 895,
       "collection": "collectibles",
@@ -3681,7 +3681,7 @@
     },
     {
       "id": 2318,
-      "floor": 180,
+      "floor": 179,
       "lastSalePrice": 156,
       "supply": 883,
       "collection": "collectibles",
@@ -3701,8 +3701,8 @@
     },
     {
       "id": 494,
-      "floor": 210.999,
-      "lastSalePrice": 161.5001,
+      "floor": 210.998,
+      "lastSalePrice": 210,
       "supply": 1770,
       "collection": "collectibles",
       "name": "Crim Peckster",
@@ -3711,7 +3711,7 @@
     },
     {
       "id": 450,
-      "floor": 213,
+      "floor": 211,
       "lastSalePrice": 177,
       "supply": 999,
       "collection": "collectibles",
@@ -3721,8 +3721,8 @@
     },
     {
       "id": 485,
-      "floor": 215.9999,
-      "lastSalePrice": 203.11,
+      "floor": 215,
+      "lastSalePrice": 197.001,
       "supply": 2318,
       "collection": "collectibles",
       "name": "Skill Shrimpy",
@@ -3732,12 +3732,22 @@
     {
       "id": 428,
       "floor": 222,
-      "lastSalePrice": 225,
+      "lastSalePrice": 204,
       "supply": 9998,
       "collection": "collectibles",
       "name": "Tunnel Mole",
       "have_boost": 1,
       "boost_text": "+0.25 Stone"
+    },
+    {
+      "id": 1540,
+      "floor": 223,
+      "lastSalePrice": 222,
+      "supply": 916,
+      "collection": "collectibles",
+      "name": "Longhorn Cowfish",
+      "have_boost": 1,
+      "boost_text": "+0.2 Milk"
     },
     {
       "id": 493,
@@ -3750,19 +3760,9 @@
       "boost_text": "Free Flower Seeds"
     },
     {
-      "id": 1540,
-      "floor": 224,
-      "lastSalePrice": 222,
-      "supply": 916,
-      "collection": "collectibles",
-      "name": "Longhorn Cowfish",
-      "have_boost": 1,
-      "boost_text": "+0.2 Milk"
-    },
-    {
       "id": 448,
-      "floor": 229.9,
-      "lastSalePrice": 224,
+      "floor": 225,
+      "lastSalePrice": 200,
       "supply": 6211,
       "collection": "collectibles",
       "name": "Lunar Calendar",
@@ -3782,7 +3782,7 @@
     {
       "id": 470,
       "floor": 239,
-      "lastSalePrice": 243.999,
+      "lastSalePrice": 225.1001,
       "supply": 1619,
       "collection": "collectibles",
       "name": "El Pollo Veloz",
@@ -3818,7 +3818,7 @@
     },
     {
       "id": 1551,
-      "floor": 275,
+      "floor": 273,
       "lastSalePrice": 222,
       "supply": 247,
       "collection": "collectibles",
@@ -3828,7 +3828,7 @@
     },
     {
       "id": 2301,
-      "floor": 277,
+      "floor": 276,
       "lastSalePrice": 259,
       "supply": 1552,
       "collection": "collectibles",
@@ -3838,8 +3838,8 @@
     },
     {
       "id": 445,
-      "floor": 278,
-      "lastSalePrice": 244,
+      "floor": 277,
+      "lastSalePrice": 223,
       "supply": 1828,
       "collection": "collectibles",
       "name": "Ayam Cemani",
@@ -3865,8 +3865,8 @@
     },
     {
       "id": 429,
-      "floor": 290,
-      "lastSalePrice": 257,
+      "floor": 292,
+      "lastSalePrice": 290,
       "supply": 3390,
       "collection": "collectibles",
       "name": "Rocky the Mole",
@@ -3885,7 +3885,7 @@
     },
     {
       "id": 3046,
-      "floor": 309,
+      "floor": 308,
       "lastSalePrice": 308,
       "supply": 442,
       "collection": "collectibles"
@@ -3912,7 +3912,7 @@
     },
     {
       "id": 1549,
-      "floor": 323,
+      "floor": 322,
       "lastSalePrice": 270,
       "supply": 481,
       "collection": "collectibles",
@@ -3921,18 +3921,8 @@
       "boost_text": "+1 Fish during Winter"
     },
     {
-      "id": 418,
-      "floor": 338,
-      "lastSalePrice": 338,
-      "supply": 512,
-      "collection": "collectibles",
-      "name": "Mysterious Parsnip",
-      "have_boost": 1,
-      "boost_text": "-50% Parsnip Growth Time"
-    },
-    {
       "id": 2154,
-      "floor": 340,
+      "floor": 339,
       "lastSalePrice": 306.989,
       "supply": 503,
       "collection": "collectibles",
@@ -3972,10 +3962,20 @@
     },
     {
       "id": 3031,
-      "floor": 396,
+      "floor": 386,
       "lastSalePrice": 222.001,
       "supply": 251,
       "collection": "collectibles"
+    },
+    {
+      "id": 418,
+      "floor": 393,
+      "lastSalePrice": 338,
+      "supply": 512,
+      "collection": "collectibles",
+      "name": "Mysterious Parsnip",
+      "have_boost": 1,
+      "boost_text": "-50% Parsnip Growth Time"
     },
     {
       "id": 2356,
@@ -3989,8 +3989,8 @@
     },
     {
       "id": 427,
-      "floor": 414,
-      "lastSalePrice": 399,
+      "floor": 405,
+      "lastSalePrice": 414,
       "supply": 3021,
       "collection": "collectibles",
       "name": "Rock Golem",
@@ -3999,7 +3999,7 @@
     },
     {
       "id": 480,
-      "floor": 425,
+      "floor": 424,
       "lastSalePrice": 400,
       "supply": 500,
       "collection": "collectibles",
@@ -4009,7 +4009,7 @@
     },
     {
       "id": 466,
-      "floor": 482,
+      "floor": 488,
       "lastSalePrice": 380,
       "supply": 525,
       "collection": "collectibles",
@@ -4026,7 +4026,7 @@
     },
     {
       "id": 490,
-      "floor": 525,
+      "floor": 523,
       "lastSalePrice": 485,
       "supply": 329,
       "collection": "collectibles",
@@ -4035,18 +4035,8 @@
       "boost_text": "20% Chance for +1 Flower"
     },
     {
-      "id": 415,
-      "floor": 575,
-      "lastSalePrice": 574,
-      "supply": 3328,
-      "collection": "collectibles",
-      "name": "Woody the Beaver",
-      "have_boost": 1,
-      "boost_text": "+20% Wood\nDisabled if Apprentice Beaver or Foreman Beaver Active"
-    },
-    {
       "id": 2828,
-      "floor": 587,
+      "floor": 583,
       "lastSalePrice": 452,
       "supply": 582,
       "collection": "collectibles",
@@ -4080,7 +4070,7 @@
     },
     {
       "id": 3054,
-      "floor": 633,
+      "floor": 634,
       "lastSalePrice": 633,
       "supply": 170,
       "collection": "collectibles"
@@ -4097,8 +4087,8 @@
     },
     {
       "id": 2157,
-      "floor": 648,
-      "lastSalePrice": 522,
+      "floor": 647,
+      "lastSalePrice": 606,
       "supply": 470,
       "collection": "collectibles",
       "name": "Cluckulator",
@@ -4114,6 +4104,16 @@
       "name": "Mootant",
       "have_boost": 1,
       "boost_text": "+0.1 Leather"
+    },
+    {
+      "id": 415,
+      "floor": 669,
+      "lastSalePrice": 575,
+      "supply": 3328,
+      "collection": "collectibles",
+      "name": "Woody the Beaver",
+      "have_boost": 1,
+      "boost_text": "+20% Wood\nDisabled if Apprentice Beaver or Foreman Beaver Active"
     },
     {
       "id": 407,
@@ -4177,7 +4177,7 @@
     },
     {
       "id": 404,
-      "floor": 880,
+      "floor": 890,
       "lastSalePrice": 830,
       "supply": 4999,
       "collection": "collectibles",
@@ -4233,13 +4233,6 @@
       "collection": "collectibles"
     },
     {
-      "id": 828,
-      "floor": 999,
-      "lastSalePrice": 99,
-      "supply": 46,
-      "collection": "collectibles"
-    },
-    {
       "id": 430,
       "floor": 999,
       "lastSalePrice": 786,
@@ -4267,34 +4260,14 @@
       "boost_text": "+3 Onions"
     },
     {
-      "id": 436,
-      "floor": 1000,
-      "lastSalePrice": 1000,
-      "supply": 1000,
-      "collection": "collectibles",
-      "name": "Wood Nymph Wendy",
-      "have_boost": 1,
-      "boost_text": "+0.2 Wood"
-    },
-    {
       "id": 2152,
-      "floor": 1087,
+      "floor": 1085,
       "lastSalePrice": 994,
       "supply": 664,
       "collection": "collectibles",
       "name": "Sheaf of Plenty",
       "have_boost": 1,
       "boost_text": "+2 Barley"
-    },
-    {
-      "id": 2261,
-      "floor": 1090,
-      "lastSalePrice": 970,
-      "supply": 325,
-      "collection": "collectibles",
-      "name": "Winter Guardian",
-      "have_boost": 1,
-      "boost_text": "Winter Disaster Protection\nBlessed Winter Events"
     },
     {
       "id": 2272,
@@ -4308,8 +4281,8 @@
     },
     {
       "id": 2262,
-      "floor": 1167,
-      "lastSalePrice": 865,
+      "floor": 1168,
+      "lastSalePrice": 900,
       "supply": 324,
       "collection": "collectibles",
       "name": "Summer Guardian",
@@ -4318,8 +4291,8 @@
     },
     {
       "id": 2264,
-      "floor": 1188,
-      "lastSalePrice": 916,
+      "floor": 1234,
+      "lastSalePrice": 1225,
       "supply": 325,
       "collection": "collectibles",
       "name": "Autumn Guardian",
@@ -4328,8 +4301,8 @@
     },
     {
       "id": 2127,
-      "floor": 1244,
-      "lastSalePrice": 999,
+      "floor": 1245,
+      "lastSalePrice": 1244,
       "supply": 563,
       "collection": "collectibles",
       "name": "Camel",
@@ -4338,7 +4311,7 @@
     },
     {
       "id": 2263,
-      "floor": 1333,
+      "floor": 1334,
       "lastSalePrice": 851,
       "supply": 325,
       "collection": "collectibles",
@@ -4347,8 +4320,28 @@
       "boost_text": "Spring Disaster Protection\nBlessed Spring Events"
     },
     {
+      "id": 436,
+      "floor": 1350,
+      "lastSalePrice": 1000,
+      "supply": 1000,
+      "collection": "collectibles",
+      "name": "Wood Nymph Wendy",
+      "have_boost": 1,
+      "boost_text": "+0.2 Wood"
+    },
+    {
+      "id": 2261,
+      "floor": 1350,
+      "lastSalePrice": 1118,
+      "supply": 325,
+      "collection": "collectibles",
+      "name": "Winter Guardian",
+      "have_boost": 1,
+      "boost_text": "Winter Disaster Protection\nBlessed Winter Events"
+    },
+    {
       "id": 2121,
-      "floor": 1375,
+      "floor": 1370,
       "lastSalePrice": 954,
       "supply": 300,
       "collection": "collectibles",
@@ -4439,7 +4432,7 @@
     },
     {
       "id": 416,
-      "floor": 2488,
+      "floor": 2486,
       "lastSalePrice": 2308,
       "supply": 2069,
       "collection": "collectibles",
@@ -4488,8 +4481,15 @@
       "boost_text": "-25% Sheep Sleep Time"
     },
     {
+      "id": 828,
+      "floor": 2998,
+      "lastSalePrice": 99,
+      "supply": 46,
+      "collection": "collectibles"
+    },
+    {
       "id": 2194,
-      "floor": 2999,
+      "floor": 2998,
       "lastSalePrice": 2401,
       "supply": 500,
       "collection": "collectibles",
@@ -4509,14 +4509,24 @@
     },
     {
       "id": 3051,
-      "floor": 3396,
+      "floor": 3393,
       "lastSalePrice": 2399,
       "supply": 110,
       "collection": "collectibles"
     },
     {
+      "id": 2715,
+      "floor": 3499,
+      "lastSalePrice": 2189,
+      "supply": 262,
+      "collection": "collectibles",
+      "name": "Magma Stone",
+      "have_boost": 1,
+      "boost_text": "-15% Lava Pit Time\n+0.15 Obsidian"
+    },
+    {
       "id": 454,
-      "floor": 3649,
+      "floor": 3499,
       "lastSalePrice": 3550,
       "supply": 200,
       "collection": "collectibles",
@@ -4535,18 +4545,8 @@
       "boost_text": "+2 Crustacean yield"
     },
     {
-      "id": 2715,
-      "floor": 3992,
-      "lastSalePrice": 2189,
-      "supply": 262,
-      "collection": "collectibles",
-      "name": "Magma Stone",
-      "have_boost": 1,
-      "boost_text": "-15% Lava Pit Time\n+0.15 Obsidian"
-    },
-    {
       "id": 3044,
-      "floor": 4500,
+      "floor": 4200,
       "lastSalePrice": 3750,
       "supply": 130,
       "collection": "collectibles"
@@ -4563,7 +4563,7 @@
     },
     {
       "id": 803,
-      "floor": 5000,
+      "floor": 4998,
       "lastSalePrice": 450,
       "supply": 33,
       "collection": "collectibles"
@@ -4617,8 +4617,8 @@
     },
     {
       "id": 2193,
-      "floor": 7800,
-      "lastSalePrice": 6700,
+      "floor": 8799,
+      "lastSalePrice": 7800,
       "supply": 275,
       "collection": "collectibles",
       "name": "Golden Sheep",
@@ -4959,7 +4959,7 @@
     },
     {
       "id": 32,
-      "floor": 0.015,
+      "floor": 0.01,
       "lastSalePrice": 0.01,
       "supply": 603914,
       "collection": "wearables"
@@ -4973,7 +4973,7 @@
     },
     {
       "id": 46,
-      "floor": 0.038,
+      "floor": 0.0379,
       "lastSalePrice": 0.0002,
       "supply": 117236,
       "collection": "wearables"
@@ -5024,29 +5024,19 @@
       "collection": "wearables"
     },
     {
-      "id": 475,
-      "floor": 0.1,
-      "lastSalePrice": 0.0023,
-      "supply": 5324,
-      "collection": "wearables",
-      "name": "Garbage Bin Hat",
-      "have_boost": 0,
-      "boost_text": ""
-    },
-    {
       "id": 580,
-      "floor": 0.1,
+      "floor": 0.0999,
       "lastSalePrice": 0.0107,
       "supply": 10074,
       "collection": "wearables"
     },
     {
-      "id": 517,
+      "id": 475,
       "floor": 0.1,
-      "lastSalePrice": 0.1,
-      "supply": 6335,
+      "lastSalePrice": 0.0999,
+      "supply": 5324,
       "collection": "wearables",
-      "name": "2026 Tiara",
+      "name": "Garbage Bin Hat",
       "have_boost": 0,
       "boost_text": ""
     },
@@ -5066,6 +5056,16 @@
       "lastSalePrice": 0.03,
       "supply": 61899,
       "collection": "wearables"
+    },
+    {
+      "id": 517,
+      "floor": 0.12,
+      "lastSalePrice": 0.1,
+      "supply": 6335,
+      "collection": "wearables",
+      "name": "2026 Tiara",
+      "have_boost": 0,
+      "boost_text": ""
     },
     {
       "id": 47,
@@ -5114,7 +5114,7 @@
     },
     {
       "id": 288,
-      "floor": 0.17,
+      "floor": 0.1699,
       "lastSalePrice": 0.0131,
       "supply": 8906,
       "collection": "wearables",
@@ -5191,7 +5191,7 @@
     },
     {
       "id": 423,
-      "floor": 0.24,
+      "floor": 0.2399,
       "lastSalePrice": 0.042,
       "supply": 3981,
       "collection": "wearables",
@@ -5312,7 +5312,7 @@
     },
     {
       "id": 420,
-      "floor": 0.4698,
+      "floor": 0.4695,
       "lastSalePrice": 0.45,
       "supply": 12813,
       "collection": "wearables",
@@ -5491,22 +5491,22 @@
       "boost_text": ""
     },
     {
+      "id": 125,
+      "floor": 1.1,
+      "lastSalePrice": 0.2,
+      "supply": 12646,
+      "collection": "wearables",
+      "name": "Fox Hat",
+      "have_boost": 0,
+      "boost_text": ""
+    },
+    {
       "id": 503,
       "floor": 1.1,
       "lastSalePrice": 0.42,
       "supply": 796,
       "collection": "wearables",
       "name": "Pet Specialist Shirt",
-      "have_boost": 0,
-      "boost_text": ""
-    },
-    {
-      "id": 125,
-      "floor": 1.1,
-      "lastSalePrice": 1,
-      "supply": 12646,
-      "collection": "wearables",
-      "name": "Fox Hat",
       "have_boost": 0,
       "boost_text": ""
     },
@@ -5606,7 +5606,7 @@
     },
     {
       "id": 210,
-      "floor": 1.984,
+      "floor": 1.9835,
       "lastSalePrice": 1.9849,
       "supply": 2315,
       "collection": "wearables",
@@ -5780,8 +5780,8 @@
     },
     {
       "id": 518,
-      "floor": 2.3,
-      "lastSalePrice": 2.2999,
+      "floor": 2.36,
+      "lastSalePrice": 2.35,
       "supply": 13488,
       "collection": "wearables",
       "name": "Walrus Onesie",
@@ -5797,6 +5797,13 @@
       "name": "Beekeeper Suit",
       "have_boost": 0,
       "boost_text": ""
+    },
+    {
+      "id": 578,
+      "floor": 2.5,
+      "lastSalePrice": 1.531,
+      "supply": 17586,
+      "collection": "wearables"
     },
     {
       "id": 570,
@@ -5826,13 +5833,6 @@
       "boost_text": ""
     },
     {
-      "id": 578,
-      "floor": 2.8999,
-      "lastSalePrice": 2.9632,
-      "supply": 17586,
-      "collection": "wearables"
-    },
-    {
       "id": 368,
       "floor": 2.94,
       "lastSalePrice": 0.55,
@@ -5854,7 +5854,7 @@
     },
     {
       "id": 359,
-      "floor": 2.9898,
+      "floor": 2.9897,
       "lastSalePrice": 1.5001,
       "supply": 334,
       "collection": "wearables",
@@ -5955,7 +5955,7 @@
     {
       "id": 447,
       "floor": 3.777,
-      "lastSalePrice": 3.7599,
+      "lastSalePrice": 1,
       "supply": 735,
       "collection": "wearables",
       "name": "Bunny Pants",
@@ -5964,8 +5964,8 @@
     },
     {
       "id": 458,
-      "floor": 3.809,
-      "lastSalePrice": 3.1,
+      "floor": 3.8,
+      "lastSalePrice": 3.0132,
       "supply": 16489,
       "collection": "wearables",
       "name": "Red Pepper Onesie",
@@ -5984,7 +5984,7 @@
     },
     {
       "id": 562,
-      "floor": 3.959,
+      "floor": 3.95,
       "lastSalePrice": 3.056,
       "supply": 13687,
       "collection": "wearables",
@@ -6349,7 +6349,7 @@
     },
     {
       "id": 476,
-      "floor": 8.3999,
+      "floor": 8.29,
       "lastSalePrice": 8.3,
       "supply": 12931,
       "collection": "wearables",
@@ -6359,7 +6359,7 @@
     },
     {
       "id": 568,
-      "floor": 8.62,
+      "floor": 8.63,
       "lastSalePrice": 2.3,
       "supply": 161,
       "collection": "wearables"
@@ -6619,6 +6619,16 @@
       "boost_text": ""
     },
     {
+      "id": 446,
+      "floor": 16,
+      "lastSalePrice": 3.5,
+      "supply": 287,
+      "collection": "wearables",
+      "name": "Handheld Bunny",
+      "have_boost": 0,
+      "boost_text": ""
+    },
+    {
       "id": 263,
       "floor": 16,
       "lastSalePrice": 3.8,
@@ -6647,16 +6657,6 @@
       "name": "Eggplant Onesie",
       "have_boost": 1,
       "boost_text": "+0.1 Eggplant"
-    },
-    {
-      "id": 446,
-      "floor": 16,
-      "lastSalePrice": 15,
-      "supply": 287,
-      "collection": "wearables",
-      "name": "Handheld Bunny",
-      "have_boost": 0,
-      "boost_text": ""
     },
     {
       "id": 488,
@@ -6720,8 +6720,8 @@
     },
     {
       "id": 445,
-      "floor": 18.789,
-      "lastSalePrice": 16.659,
+      "floor": 18,
+      "lastSalePrice": 3,
       "supply": 248,
       "collection": "wearables",
       "name": "Carrot Pitchfork",
@@ -6870,6 +6870,16 @@
       "boost_text": ""
     },
     {
+      "id": 401,
+      "floor": 21.9,
+      "lastSalePrice": 23.8,
+      "supply": 3133,
+      "collection": "wearables",
+      "name": "White Sheep Onesie",
+      "have_boost": 1,
+      "boost_text": "+0.25 Wool"
+    },
+    {
       "id": 466,
       "floor": 22,
       "lastSalePrice": 19,
@@ -6878,16 +6888,6 @@
       "name": "Paint Spray Can",
       "have_boost": 0,
       "boost_text": ""
-    },
-    {
-      "id": 401,
-      "floor": 22,
-      "lastSalePrice": 23.8,
-      "supply": 3133,
-      "collection": "wearables",
-      "name": "White Sheep Onesie",
-      "have_boost": 1,
-      "boost_text": "+0.25 Wool"
     },
     {
       "id": 133,
@@ -6900,24 +6900,24 @@
       "boost_text": ""
     },
     {
-      "id": 477,
-      "floor": 23.7499,
-      "lastSalePrice": 20.6,
-      "supply": 2383,
-      "collection": "wearables",
-      "name": "Architect Ruler",
-      "have_boost": 1,
-      "boost_text": "-25% Crafting Box Time"
-    },
-    {
       "id": 27,
-      "floor": 24,
+      "floor": 23,
       "lastSalePrice": 24,
       "supply": 5001,
       "collection": "wearables",
       "name": "Sunflower Amulet",
       "have_boost": 1,
       "boost_text": "+10% Sunflower"
+    },
+    {
+      "id": 477,
+      "floor": 24,
+      "lastSalePrice": 23.75,
+      "supply": 2383,
+      "collection": "wearables",
+      "name": "Architect Ruler",
+      "have_boost": 1,
+      "boost_text": "-25% Crafting Box Time"
     },
     {
       "id": 495,
@@ -6972,7 +6972,7 @@
     {
       "id": 422,
       "floor": 27.49,
-      "lastSalePrice": 27.489,
+      "lastSalePrice": 27.49,
       "supply": 921,
       "collection": "wearables",
       "name": "Ladybug Suit",
@@ -6990,8 +6990,18 @@
       "boost_text": ""
     },
     {
+      "id": 28,
+      "floor": 29,
+      "lastSalePrice": 24,
+      "supply": 5000,
+      "collection": "wearables",
+      "name": "Carrot Amulet",
+      "have_boost": 1,
+      "boost_text": "-20% Carrot Plot Growth time"
+    },
+    {
       "id": 251,
-      "floor": 29.988,
+      "floor": 29.9869,
       "lastSalePrice": 24.2001,
       "supply": 3133,
       "collection": "wearables",
@@ -7035,16 +7045,6 @@
       "lastSalePrice": 19.9,
       "supply": 75,
       "collection": "wearables"
-    },
-    {
-      "id": 28,
-      "floor": 30,
-      "lastSalePrice": 24,
-      "supply": 5000,
-      "collection": "wearables",
-      "name": "Carrot Amulet",
-      "have_boost": 1,
-      "boost_text": "-20% Carrot Plot Growth time"
     },
     {
       "id": 281,
@@ -7149,7 +7149,7 @@
     {
       "id": 174,
       "floor": 39,
-      "lastSalePrice": 35.5001,
+      "lastSalePrice": 36.69,
       "supply": 3183,
       "collection": "wearables",
       "name": "Corn Onesie",
@@ -7188,7 +7188,7 @@
     },
     {
       "id": 276,
-      "floor": 48.9899,
+      "floor": 48.9,
       "lastSalePrice": 37.5021,
       "supply": 2894,
       "collection": "wearables",
@@ -7288,7 +7288,7 @@
     },
     {
       "id": 564,
-      "floor": 58,
+      "floor": 59,
       "lastSalePrice": 21,
       "supply": 111,
       "collection": "wearables"
@@ -7305,8 +7305,8 @@
     },
     {
       "id": 16,
-      "floor": 61,
-      "lastSalePrice": 60,
+      "floor": 60,
+      "lastSalePrice": 61,
       "supply": 3011,
       "collection": "wearables",
       "name": "Chef Apron",
@@ -7315,8 +7315,8 @@
     },
     {
       "id": 29,
-      "floor": 62,
-      "lastSalePrice": 58,
+      "floor": 63,
+      "lastSalePrice": 62,
       "supply": 2999,
       "collection": "wearables",
       "name": "Beetroot Amulet",
@@ -7335,7 +7335,7 @@
     },
     {
       "id": 238,
-      "floor": 66.97,
+      "floor": 66.48,
       "lastSalePrice": 60,
       "supply": 2353,
       "collection": "wearables",
@@ -7538,19 +7538,9 @@
       "boost_text": ""
     },
     {
-      "id": 282,
-      "floor": 107,
-      "lastSalePrice": 107,
-      "supply": 2835,
-      "collection": "wearables",
-      "name": "Crimstone Armor",
-      "have_boost": 1,
-      "boost_text": "+0.1 Crimstones"
-    },
-    {
       "id": 278,
       "floor": 108,
-      "lastSalePrice": 107,
+      "lastSalePrice": 108,
       "supply": 2108,
       "collection": "wearables",
       "name": "Beekeeper Hat",
@@ -7566,6 +7556,16 @@
       "name": "Crab Trap",
       "have_boost": 1,
       "boost_text": "+1 Crab when digging or drilling"
+    },
+    {
+      "id": 282,
+      "floor": 114,
+      "lastSalePrice": 108,
+      "supply": 2835,
+      "collection": "wearables",
+      "name": "Crimstone Armor",
+      "have_boost": 1,
+      "boost_text": "+0.1 Crimstones"
     },
     {
       "id": 104,
@@ -7657,7 +7657,7 @@
     {
       "id": 560,
       "floor": 193,
-      "lastSalePrice": 192.9,
+      "lastSalePrice": 180,
       "supply": 1731,
       "collection": "wearables",
       "name": "Deep Sea Salt Cave Background",
@@ -7676,7 +7676,7 @@
     },
     {
       "id": 454,
-      "floor": 205,
+      "floor": 204,
       "lastSalePrice": 154,
       "supply": 350,
       "collection": "wearables",
@@ -7706,7 +7706,7 @@
     },
     {
       "id": 403,
-      "floor": 247,
+      "floor": 246,
       "lastSalePrice": 205,
       "supply": 523,
       "collection": "wearables",
@@ -7736,7 +7736,7 @@
     },
     {
       "id": 373,
-      "floor": 292.9997,
+      "floor": 292.9989,
       "lastSalePrice": 206.0001,
       "supply": 587,
       "collection": "wearables",
@@ -7786,7 +7786,7 @@
     },
     {
       "id": 559,
-      "floor": 329,
+      "floor": 327,
       "lastSalePrice": 290,
       "supply": 833,
       "collection": "wearables",
@@ -7796,23 +7796,13 @@
     },
     {
       "id": 424,
-      "floor": 344,
+      "floor": 343,
       "lastSalePrice": 285.1,
       "supply": 993,
       "collection": "wearables",
       "name": "Crab Hat",
       "have_boost": 1,
       "boost_text": "+1 treasure when fishing"
-    },
-    {
-      "id": 526,
-      "floor": 374,
-      "lastSalePrice": 365,
-      "supply": 1864,
-      "collection": "wearables",
-      "name": "Corn Silk Hair",
-      "have_boost": 1,
-      "boost_text": "+2 Corn"
     },
     {
       "id": 555,
@@ -7826,7 +7816,7 @@
     },
     {
       "id": 456,
-      "floor": 377,
+      "floor": 376,
       "lastSalePrice": 328,
       "supply": 200,
       "collection": "wearables",
@@ -7836,10 +7826,20 @@
     },
     {
       "id": 582,
-      "floor": 379,
+      "floor": 383,
       "lastSalePrice": 332,
       "supply": 617,
       "collection": "wearables"
+    },
+    {
+      "id": 526,
+      "floor": 386,
+      "lastSalePrice": 365,
+      "supply": 1864,
+      "collection": "wearables",
+      "name": "Corn Silk Hair",
+      "have_boost": 1,
+      "boost_text": "+2 Corn"
     },
     {
       "id": 537,
@@ -7943,7 +7943,7 @@
     },
     {
       "id": 408,
-      "floor": 510,
+      "floor": 509,
       "lastSalePrice": 470,
       "supply": 729,
       "collection": "wearables",
@@ -7953,7 +7953,7 @@
     },
     {
       "id": 310,
-      "floor": 517,
+      "floor": 515,
       "lastSalePrice": 387,
       "supply": 529,
       "collection": "wearables",
@@ -8013,7 +8013,7 @@
     },
     {
       "id": 427,
-      "floor": 655,
+      "floor": 654,
       "lastSalePrice": 485,
       "supply": 450,
       "collection": "wearables",
@@ -8023,7 +8023,7 @@
     },
     {
       "id": 480,
-      "floor": 672,
+      "floor": 671,
       "lastSalePrice": 601,
       "supply": 170,
       "collection": "wearables",
@@ -8073,7 +8073,7 @@
     },
     {
       "id": 434,
-      "floor": 1068,
+      "floor": 1072,
       "lastSalePrice": 1025,
       "supply": 300,
       "collection": "wearables",
@@ -8122,16 +8122,6 @@
       "boost_text": ""
     },
     {
-      "id": 371,
-      "floor": 1500,
-      "lastSalePrice": 920,
-      "supply": 265,
-      "collection": "wearables",
-      "name": "Lemon Shield",
-      "have_boost": 1,
-      "boost_text": "+1 Lemon"
-    },
-    {
       "id": 257,
       "floor": 1553,
       "lastSalePrice": 1051,
@@ -8140,6 +8130,16 @@
       "name": "Pickaxe Shark",
       "have_boost": 1,
       "boost_text": "-15% Gold recovery time\n10% chance for gold to recover instantly"
+    },
+    {
+      "id": 371,
+      "floor": 1600,
+      "lastSalePrice": 920,
+      "supply": 265,
+      "collection": "wearables",
+      "name": "Lemon Shield",
+      "have_boost": 1,
+      "boost_text": "+1 Lemon"
     },
     {
       "id": 501,
@@ -8217,7 +8217,7 @@
     },
     {
       "id": 431,
-      "floor": 3220,
+      "floor": 3215,
       "lastSalePrice": 1950,
       "supply": 150,
       "collection": "wearables",
@@ -8287,8 +8287,8 @@
     },
     {
       "id": 30,
-      "floor": 4800,
-      "lastSalePrice": 3720,
+      "floor": 4880,
+      "lastSalePrice": 4800,
       "supply": 800,
       "collection": "wearables",
       "name": "Green Amulet",
@@ -8297,7 +8297,7 @@
     },
     {
       "id": 457,
-      "floor": 5499,
+      "floor": 5496,
       "lastSalePrice": 3878,
       "supply": 205,
       "collection": "wearables",
@@ -8307,7 +8307,7 @@
     },
     {
       "id": 407,
-      "floor": 5994,
+      "floor": 5698,
       "lastSalePrice": 5337,
       "supply": 265,
       "collection": "wearables",
@@ -8653,5 +8653,5 @@
       "boost_text": ""
     }
   ],
-  "updatedAt": 1796572758431
+  "updatedAt": 1796597961173
 }
